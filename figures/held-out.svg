@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="510" viewBox="0 0 980 510" role="img" aria-labelledby="title description">
+<title id="title">Correct in both wordings, by task</title>
+<desc id="description">Scores out of 30 patients per family for dictionary routing, Qwen function selection, and Qwen SQL generation.</desc>
+<rect width="980" height="510" rx="14" fill="#f5f6f1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#153d3d">
+<text x="32" y="46" font-weight="bold" font-size="26">Correct in both wordings</text>
+<text x="948" y="44" text-anchor="end" font-size="17">30 held-out charts · 8 tasks per patient</text>
+<path d="M32 66H948" stroke="#b6c8c0"/>
+<g font-size="18" font-weight="bold"><text x="32" y="100">Task</text><text x="227" y="100">Dictionary</text><text x="475" y="100">Qwen + functions</text><text x="725" y="100">Qwen + SQL</text></g>
+<g font-size="18">
+<text x="32" y="138">HbA1c</text>
+<rect x="227" y="125" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="125" width="168.0" height="13" rx="3" fill="#507290"/>
+<text x="435" y="138" text-anchor="end">30</text>
+<rect x="475" y="125" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="125" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="138" text-anchor="end">30</text>
+<rect x="725" y="125" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="125" width="44.8" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="138" text-anchor="end">8</text>
+<text x="32" y="178">Creatinine</text>
+<rect x="227" y="165" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="165" width="168.0" height="13" rx="3" fill="#507290"/>
+<text x="435" y="178" text-anchor="end">30</text>
+<rect x="475" y="165" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="165" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="178" text-anchor="end">30</text>
+<rect x="725" y="165" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="165" width="39.2" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="178" text-anchor="end">7</text>
+<text x="32" y="218">Medications</text>
+<rect x="227" y="205" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="205" width="168.0" height="13" rx="3" fill="#507290"/>
+<text x="435" y="218" text-anchor="end">30</text>
+<rect x="475" y="205" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="205" width="162.4" height="13" rx="3" fill="#067469"/>
+<text x="683" y="218" text-anchor="end">29</text>
+<rect x="725" y="205" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="205" width="44.8" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="218" text-anchor="end">8</text>
+<text x="32" y="258">Encounters</text>
+<rect x="227" y="245" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="245" width="134.4" height="13" rx="3" fill="#507290"/>
+<text x="435" y="258" text-anchor="end">24</text>
+<rect x="475" y="245" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="245" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="258" text-anchor="end">30</text>
+<rect x="725" y="245" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="245" width="11.2" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="258" text-anchor="end">2</text>
+<text x="32" y="298">Allergies</text>
+<rect x="227" y="285" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="285" width="168.0" height="13" rx="3" fill="#507290"/>
+<text x="435" y="298" text-anchor="end">30</text>
+<rect x="475" y="285" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="285" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="298" text-anchor="end">30</text>
+<rect x="725" y="285" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="285" width="22.4" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="298" text-anchor="end">4</text>
+<text x="32" y="338">Blood pressure</text>
+<rect x="227" y="325" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="325" width="151.2" height="13" rx="3" fill="#507290"/>
+<text x="435" y="338" text-anchor="end">27</text>
+<rect x="475" y="325" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="325" width="162.4" height="13" rx="3" fill="#067469"/>
+<text x="683" y="338" text-anchor="end">29</text>
+<rect x="725" y="325" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="325" width="11.2" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="338" text-anchor="end">2</text>
+<text x="32" y="378">UACR</text>
+<rect x="227" y="365" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="365" width="168.0" height="13" rx="3" fill="#507290"/>
+<text x="435" y="378" text-anchor="end">30</text>
+<rect x="475" y="365" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="365" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="378" text-anchor="end">30</text>
+<rect x="725" y="365" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="365" width="61.6" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="378" text-anchor="end">11</text>
+<text x="32" y="418">Conditions</text>
+<rect x="227" y="405" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="227" y="405" width="151.2" height="13" rx="3" fill="#507290"/>
+<text x="435" y="418" text-anchor="end">27</text>
+<rect x="475" y="405" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="475" y="405" width="168.0" height="13" rx="3" fill="#067469"/>
+<text x="683" y="418" text-anchor="end">30</text>
+<rect x="725" y="405" width="168.0" height="13" rx="3" fill="#dfe5df"/>
+<rect x="725" y="405" width="16.8" height="13" rx="3" fill="#a95432"/>
+<text x="933" y="418" text-anchor="end">3</text>
+</g><path d="M32 440H948" stroke="#b6c8c0"/><g font-size="19" font-weight="bold"><text x="32" y="481">All tasks</text><text x="227" y="481">228 / 240</text><text x="475" y="481">238 / 240</text><text x="725" y="481">45 / 240</text></g></g></svg>

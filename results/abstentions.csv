@@ -1,0 +1,17 @@
+cohort,patient,family,wording,request,chosen,function_correct
+test,SYN-0012,active_conditions,paraphrase,What was on the patient's verified list of ongoing health issues?,active_conditions,True
+test,SYN-0011,latest_blood_pressure,paraphrase,What's the last qualifying pressure reading with both the top and bottom numbers?,latest_blood_pressure,True
+test,SYN-0031,completed_encounters,paraphrase,What care contacts had been completed within the defined start window?,completed_encounters,True
+test,SYN-0040,completed_encounters,paraphrase,Which patient interactions had finished by the cutoff within the defined start window?,completed_encounters,True
+test,SYN-0024,completed_encounters,paraphrase,Which patient interactions had finished by the cutoff within the defined start window?,completed_encounters,True
+test,SYN-0006,completed_encounters,paraphrase,What care contacts had been completed within the defined start window?,completed_encounters,True
+test,SYN-0039,latest_blood_pressure,paraphrase,What's the last qualifying pressure reading with both the top and bottom numbers?,latest_blood_pressure,True
+test,SYN-0018,completed_encounters,paraphrase,What care contacts had been completed within the defined start window?,completed_encounters,True
+test,SYN-0024,active_conditions,paraphrase,What was on the patient's verified list of ongoing health issues?,active_conditions,True
+test,SYN-0022,latest_blood_pressure,paraphrase,What's the last qualifying pressure reading with both the top and bottom numbers?,latest_blood_pressure,True
+test,SYN-0012,completed_encounters,paraphrase,Which patient interactions had finished by the cutoff within the defined start window?,completed_encounters,True
+test,SYN-0040,active_conditions,paraphrase,What was on the patient's verified list of ongoing health issues?,active_conditions,True
+dev,SYN-0038,active_conditions,paraphrase,What was on the patient's verified list of ongoing health issues?,active_conditions,True
+dev,SYN-0038,completed_encounters,paraphrase,Which patient interactions had finished by the cutoff within the defined start window?,completed_encounters,True
+dev,SYN-0025,completed_encounters,paraphrase,What care contacts had been completed within the defined start window?,completed_encounters,True
+dev,SYN-0036,latest_blood_pressure,paraphrase,What's the last qualifying pressure reading with both the top and bottom numbers?,latest_blood_pressure,True

@@ -1,0 +1,5 @@
+cohort,left,right,both,left_only,right_only,neither,delta_pp,loo_min_pp,loo_max_pp
+test,qwen_function,rules,226,12,2,0,4.166666666666666,3.4482758620689653,5.172413793103448
+test,qwen_sql,qwen_function,45,0,193,2,-80.41666666666667,-81.03448275862068,-79.74137931034483
+dev,qwen_function,rules,76,4,0,0,5.0,2.7777777777777777,5.555555555555555
+dev,qwen_sql,qwen_function,17,0,63,0,-78.75,-83.33333333333334,-76.38888888888889

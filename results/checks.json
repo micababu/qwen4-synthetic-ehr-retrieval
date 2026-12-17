@@ -1,0 +1,35 @@
+{
+  "test": {
+    "seconds": 1747.1730418205261,
+    "fallback_calls": 12,
+    "fallback_right": 480,
+    "format_replay": 302,
+    "wins": 12,
+    "losses": 2,
+    "replayed": 1324,
+    "missing_ids": 96,
+    "foreign_ids": 0
+  },
+  "dev": {
+    "seconds": 543.408634185791,
+    "fallback_calls": 4,
+    "fallback_right": 160,
+    "format_replay": 112,
+    "wins": 4,
+    "losses": 0,
+    "replayed": 451,
+    "missing_ids": 18,
+    "foreign_ids": 0
+  },
+  "all": {
+    "seconds": 2290.581676006317,
+    "fallback_calls": 16,
+    "fallback_right": 640,
+    "format_replay": 414,
+    "wins": 16,
+    "losses": 2,
+    "replayed": 1775,
+    "missing_ids": 114,
+    "foreign_ids": 0
+  }
+}
