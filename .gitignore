@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.ruff_cache/
+/output/
+/runs/
+/private/
+/publication/
+*LinkedIn*
+*.safetensors
+*.gguf

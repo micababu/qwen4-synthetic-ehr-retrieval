@@ -2,7 +2,7 @@
 
 How often can a search find the right patient records when you ask the same question two ways?
 
-[**Open the interactive report**](https://micababu.github.io/qwen4-synthetic-ehr-retrieval/) · [Download the offline report](https://github.com/micababu/qwen4-synthetic-ehr-retrieval/raw/refs/heads/main/docs/index.html) · [Technical methodology](METHODS.md) · [Results and timings](results/summary.csv)
+[**Open the interactive report**](https://micababu.github.io/qwen4-synthetic-ehr-retrieval/) · [**Run the experiment**](REPRODUCE.md) · [Download the offline report](https://github.com/micababu/qwen4-synthetic-ehr-retrieval/raw/refs/heads/main/docs/index.html) · [Technical methodology](METHODS.md) · [Results and timings](results/summary.csv)
 
 I ran Qwen4-35B-A3B locally on my Mac. All three approaches used the same patient records, questions and scoring rules.
 
@@ -29,6 +29,18 @@ In the [report](https://micababu.github.io/qwen4-synthetic-ehr-retrieval/), choo
 Giving Qwen a choice of ready-made searches worked best here. Writing SQL required it to implement the rules for dates, record status and output fields itself. Some answers failed because of formatting. In seven cases, the query ran and returned an empty list even though matching records existed.
 
 These combined results describe this set of synthetic charts and repeated question wordings. The experiment tested record retrieval. It did not assess clinical safety. The [technical methodology](METHODS.md) explains how the patients and questions were selected and which comparison was planned in advance.
+
+## Run it yourself
+
+The repository includes the [40 synthetic patients](experiment/benchmark/data/patients.sqlite), [code for all three approaches](experiment/workflow.py), prompts and scoring tools. Replay all 1,920 evaluations with Python 3.10 or later. No model download is needed for replay.
+
+```sh
+git clone https://github.com/micababu/qwen4-synthetic-ehr-retrieval.git
+cd qwen4-synthetic-ehr-retrieval
+python3 experiment/run.py replay
+```
+
+Replay reruns the rules and executes Qwen’s saved choices against the patient records. To generate new answers with Qwen, follow the [local model setup and run instructions](REPRODUCE.md#2-generate-fresh-answers-with-qwen).
 
 ## Inspect the evidence
 

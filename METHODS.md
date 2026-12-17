@@ -59,7 +59,7 @@ The [archived scorer](https://github.com/micababu/medgemma-synthetic-ehr-retriev
 
 On the test charts, the two function workflows both passed 226 pairs. Qwen alone passed 12 and rules alone passed two. The net difference is 10/240, or **4.17 percentage points**. Recomputing it after dropping each chart in turn gave +3.45 to +5.17 points. This range describes sensitivity to individual charts. It is not a confidence interval. Repeated tasks and wording templates limit generalisation.
 
-All 1,775 calls that reached the retrieval tools were replayed locally. A separate exact-value comparison agreed with the original scores on all 1,920 attempts. No returned ID matched another chart. There were 114 returned rows without a row ID. The [public verification script](verify.py) independently checks the published rows, pair outcomes and totals. This reader-facing release omits the private notebook, raw run journals, database copies and model weights.
+All 1,775 calls that reached the retrieval tools were replayed locally. A separate exact-value comparison agreed with the original scores on all 1,920 attempts. No returned ID matched another chart. There were 114 returned rows without a row ID. The [public verification script](verify.py) independently checks the published rows, pair outcomes and totals. The [reproduction guide](REPRODUCE.md) covers offline replay and fresh local inference. The public runner combines the original run scripts and checks the same synthetic database, task order and model requests. It uses the published function choices and SQL for replay. The model weights are available separately. The private notebook and raw run journals remain outside the repository.
 
 ### Exploratory replays
 

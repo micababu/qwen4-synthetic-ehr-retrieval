@@ -1,0 +1,88 @@
+latest_hba1c
+Which numerical glycated haemoglobin result was most recently available?
+Find the newest eligible A1c value.
+What was the last numeric HbA1c on file?
+Show the latest measured glycated hemoglobin value.
+Pull the most recent available Hb A1c measurement.
+What's the newest numeric glycosylated haemoglobin result?
+Which hemoglobin A1c reading came last?
+Give me the last eligible haemoglobin A1c number.
+What is the most recent numeric HbA1c result in the chart?
+I'd like the latest available A1C lab value.
+latest_creatinine
+Show the newest numeric creatinine measurement.
+What was the last available serum creatinine value?
+Pull the most recent numeric SCr.
+Which result for creatinine came last?
+Find the latest available serum Cr number.
+Can I see the latest creatinine lab value?
+What's the most recent numerical creatinine reading on file?
+Give me the newest eligible creatinine value.
+Which numeric serum creatinine was last recorded by clinical time?
+Retrieve the most recent creatinine result with a numeric value.
+active_medications
+Which medicines are currently listed as active?
+List every ongoing drug exposure.
+Show the active medication list at the cutoff.
+What meds were current then?
+Pull the documented drugs still in use according to the chart.
+Which medication courses were open at that point?
+Find all active medicine records and dosing details.
+What was on the current med list at that time?
+Give me all ongoing pharmacotherapy entries.
+Which drug exposures had started and had yet to end?
+completed_encounters
+Which visits had already finished?
+Find all completed appointments in the visit window.
+List every encounter that started in the window and finished by the cutoff.
+Show me the visits that were over by then.
+What care contacts had been completed within the defined start window?
+Pull the finished visits on file.
+Which encounters were completed as of then?
+List all concluded visits for that period.
+Show every completed care episode in the catalog's visit window.
+Which patient interactions had finished by the cutoff within the defined start window?
+active_allergies
+List all confirmed allergies still active at the cutoff.
+Which verified allergic reactions are current?
+What active hypersensitivities have been confirmed?
+Show the confirmed allergy list in effect then.
+Which substances are documented as causing a confirmed, ongoing allergic reaction?
+Find the active, verified entries for hypersensitivity.
+What allergens are currently confirmed for this patient?
+List ongoing confirmed allergies from the chart.
+Pull the current confirmed allergy records.
+Which allergy entries were active and verified at that point?
+latest_blood_pressure
+What is the latest BP pair from a completed visit?
+Show the newest eligible systolic and diastolic reading together.
+Find the most recent blood pressure linked to a finished encounter.
+Which paired arterial pressure measurement came last?
+Pull the latest qualifying BP from a visit that had ended.
+What was the last documented systolic/diastolic pair eligible at the cutoff?
+Get the newest blood-pressure reading from a completed encounter.
+Show both numbers from the most recent eligible BP check.
+What's the last qualifying pressure reading with both the top and bottom numbers?
+Find the latest pair of systolic and diastolic values from one finished visit.
+latest_uacr
+What's the newest numerical urine albumin-to-creatinine ratio?
+Find the most recent UACR value.
+Which urinary albumin creatinine ratio was latest?
+Pull the last eligible numeric ACR in urine.
+Give me the latest quantitative urine albumin/creatinine result.
+Show the newest numeric urinary albumin-to-creatinine ratio.
+What is the most recent urine ACR measurement on file?
+Retrieve the last eligible UACR number.
+Which numeric ratio of albumin to creatinine in urine was most recent?
+Find the latest available urinary ACR value.
+active_conditions
+What confirmed diagnoses were active on the chart?
+Show every verified ongoing health problem.
+List all current confirmed conditions.
+Which diagnoses were documented as confirmed and still active then?
+Pull the active entries from the confirmed problem list.
+What established disorders remained active at the cutoff?
+Find all confirmed diagnoses that had not resolved.
+Which illnesses were on record as active and confirmed?
+Give me the documented active conditions with confirmed status.
+What was on the patient's verified list of ongoing health issues?
